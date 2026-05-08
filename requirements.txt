@@ -1,0 +1,4 @@
+flask
+pandas
+qrcode
+openpyxl
